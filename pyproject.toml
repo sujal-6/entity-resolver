@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entity-resolver"
+version = "0.1.0"
+description = "Fast, dependency-free record linkage for two company registers (pure standard library)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+er-match = "entity_resolver.match:main"
+er-eval = "entity_resolver.evaluate:main"
+er-eda = "entity_resolver.eda:main"
+er-sweep = "entity_resolver.sweep:main"
+
+[tool.setuptools]
+packages = ["entity_resolver"]
