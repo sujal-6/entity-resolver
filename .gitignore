@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+demo_data/
+matches.csv
+eda_report.txt
+register_a.csv
+register_b.csv
+sample_key.csv
+.pytest_cache/
+.coverage
+*.pyo
